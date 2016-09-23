@@ -3,6 +3,7 @@ The data is laid out as follows:
 factions = {
         factionIndex = number -- The master index (in case you've filtered the list) -e.g. via GetAllActiveFactionsInfo();
         name = string, -- name of the faction
+        standingID = number, The standing ID as per the standard API
         standing = string -- Text of the faction/friend standing
         min = number, -- The minimum value of the reputation bar at the given standing with faction/friend 
         max = number, -- The maximum value of the reputation bar at the given standing with faction/friend
