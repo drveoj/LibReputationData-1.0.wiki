@@ -1,6 +1,7 @@
 The data is laid out as follows:
 ```lua
 factions = {
+        factionIndex = number -- The master index (in case you've filtered the list) -e.g. via GetAllActiveFactionsInfo();
         name = string, -- name of the faction
         standingID = number, -- current standing ID with the given faction as per the Blizzard API call GetFactionInfo docs
         min = number, -- The minimum value of the reputation bar at the given standing 
