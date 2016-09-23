@@ -3,8 +3,8 @@ Forces a complete scan of all known factions.
 
 ---
 #####`:GetWatchedFaction()`
-Returns the factionID or the currently watched faction. 
-  1. `artifactID` (*number* or *nil*)
+Returns the factionIndex of the currently watched faction. 
+  1. `factionIndex` (*number* or *nil*)
 
 ---
 #####`:GetAllFactionsInfo()`
