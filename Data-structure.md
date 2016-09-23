@@ -2,10 +2,7 @@ The data is laid out as follows:
 ```lua
 factions = {
         name = string, -- name of the faction
-        standing = {    
-                        id = number, -- current standing ID with the given faction as per the Blizzard API call GetFactionInfo docs
-                        name = string -- Name of the standing  (e.g. Hated, Friendly, Neutral etc.)
-        }
+        standingID = number, -- current standing ID with the given faction as per the Blizzard API call GetFactionInfo docs
         min = number, -- The minimum value of the reputation bar at the given standing 
         max = number, -- The maximum value of the reputation bar at the given standing 
         value = number, -- The player's current reputation with the faction 
