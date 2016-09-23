@@ -45,7 +45,7 @@ local name, addon = ...
 local LRD = LibStub("LibReputationData-1.0")
 
 -- Note: Your addon should usually always hook this and not assume there's any faction info until it's fired
-function addon:FACTION_LOADED()
+function addon:FACTIONS_LOADED()
     local index, data = LRD:GetReputationInfo() -- Get's watched faction
     if index then
        print(index, data.name)
@@ -57,9 +57,9 @@ function addon:REPUTATION_CHANGED(message, factionIndex, amount)
     print(index == factionIndex, data.name)
 end
 
+LRD.RegisterCallback(addon, "FACTIONS_LOADED")
 LRD.RegisterCallback(addon, "REPUTATION_CHANGED")
-LRD.RegisterCallback(addon, "REPUTATION_CHANGED")
-LRD:ForceUpdate() -- Will make LibReputationData go grab factions at the earliest possible time and eventually fire a FACTION_LOADED when it does.
+LRD:ForceUpdate() -- Will make LibReputationData go grab factions at the earliest possible time and eventually fire a FACTIONS_LOADED when it does.
 ```
 
 Please read the [API](API), [Events](Events) and [Data structure](Data-structure) documentation for further details.
