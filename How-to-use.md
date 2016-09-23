@@ -44,9 +44,9 @@ Simple example:
 local name, addon = ...
 local LRD = LibStub("LibReputationData-1.0")
 
-function addon:REPUTATION_CHANGED(message, factionID, amount)
-    local id, data = LRD:GetReputationInfo(factionID)
-    print(id == factionID, data.name)
+function addon:REPUTATION_CHANGED(message, factionIndex, amount)
+    local index, data = LRD:GetReputationInfo(factionIndex)
+    print(index == factionIndex, data.name)
 end
 
 LRD.RegisterCallback(addon, "REPUTATION_CHANGED")
